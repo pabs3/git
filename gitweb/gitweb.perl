@@ -901,6 +901,7 @@ our %actions = (
 	"snapshot" => \&git_snapshot,
 	"object" => \&git_object,
 	# those below don't need $project
+	"json" => \&git_json,
 	"opml" => \&git_opml,
 	"project_list" => \&git_project_list,
 	"project_index" => \&git_project_index,
